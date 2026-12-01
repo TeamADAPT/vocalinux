@@ -323,6 +323,8 @@ def main():
         elif result == "no":
             from .ui import autostart_manager
 
+import utils.transport
+import utils.session
             autostart_manager.set_autostart(False)
             config_manager.set("general", "autostart", False)
 
